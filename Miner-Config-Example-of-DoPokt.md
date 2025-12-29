@@ -102,7 +102,7 @@ deduplication_ttl_blocks: 10
 batch_size: 1000
 ack_batch_size: 50
 hot_reload_enabled: true
-cache_ttl: "2h"
+cache_ttl: "24h"
 
 # Pre-discovered applications (optional)
 known_applications:
