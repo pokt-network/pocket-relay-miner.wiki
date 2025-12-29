@@ -60,7 +60,7 @@ relay_meter:
   enabled: true
   redis_key_prefix: "ha"
   fail_behavior: "open"
-  cache_ttl: 2h
+  cache_ttl: 24h
 
 # ==============================================================================
 # HTTP Transport Settings
